@@ -1,0 +1,1537 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Riya Cake Studio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+
+<!--NAVBAR-->
+
+<div class="navbar">
+
+    <div class="logo">
+        <a href="#home">
+            <img src="logo.jpeg" alt="Riya Cake Studio">
+        </a>
+    </div>
+
+    <!-- <a href="#home" class="nav-link">Home</a> -->
+
+    <a href="#cakes" class="nav-link">Cakes</a>
+
+    <a href="#about" class="nav-link">About Us</a>
+
+    <a href="#contact" class="nav-link">Contact</a>
+
+
+    <!-- CART -->
+
+    <div class="cart">
+
+        <i class="fa-solid fa-cart-shopping"></i>
+
+        <span class="cart-count">0</span>
+
+    </div>
+
+
+    <!--CART POPUP-->
+
+    <div class="cart-overlay">
+
+        <div class="cart-box">
+
+            <div class="cart-header">
+
+                <h2>Your Cart</h2>
+
+                <button class="close-cart">&times;</button>
+
+            </div>
+
+
+            <div class="cart-items">
+                <!-- Cart products will appear here -->
+            </div>
+
+
+            <div class="cart-footer">
+
+                <h3>
+                    Total:
+                    ₹<span class="cart-total">0</span>
+                </h3>
+
+                <button class="checkout-btn">
+                    Proceed to Order
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!--HERO SECTION-->
+
+<div class="herosection" id="home">
+
+    <!-- <img src="hero.png" alt="Riya Cake Studio"> -->
+
+    <h1>
+        Delicious Cakes for Every Celebration
+    </h1>
+
+    <p>
+        Freshly baked cakes made with love,
+        using quality ingredients
+        to make every celebration extra special.
+    </p>
+
+    <button onclick="document.querySelector('.order-section').scrollIntoView({ behavior: 'smooth' })">
+        Order Now
+    </button>
+
+</div>
+
+
+
+<!--CATEGORIES-->
+
+<div class="categories">
+
+    <div class="category-card" data-category="all">
+        <img src="white.jpeg" alt="All Cakes">
+        <h3>All Cakes</h3>
+    </div>
+
+    <div class="category-card" data-category="birthday">
+        <img src="birthday.jpeg" alt="Birthday Cakes">
+        <h3>Birthday Cakes</h3>
+    </div>
+
+    <div class="category-card" data-category="wedding">
+        <img src="wedding.jpeg" alt="Wedding Cakes">
+        <h3>Wedding Cakes</h3>
+    </div>
+
+    <div class="category-card" data-category="anniversary">
+        <img src="anniversarycake.jpeg" alt="Anniversary Cakes">
+        <h3>Anniversary Cakes</h3>
+    </div>
+
+    <div class="category-card" data-category="chocolate">
+        <img src="chocolate.jpeg" alt="Chocolate Cakes">
+        <h3>Chocolate Cakes</h3>
+    </div>
+
+
+    <div class="category-card" data-category="children">
+        <img src="childrencake.jpeg" alt="Children's Cakes">
+        <h3>Children's Cakes</h3>
+    </div>
+
+    <div class="category-card" data-category="bento">
+        <img src="bento.jpeg" alt="Bento Cakes">
+        <h3>Bento Cakes</h3>
+    </div>
+
+    <div class="category-card" data-category="cupcake">
+        <img src="cupcake.jpeg" alt="Cupcakes">
+        <h3>Pastries and Cupcakes</h3>
+    </div>
+  
+
+
+</div>
+
+
+<!--POPULAR / CATEGORY CAKES-->
+
+<div class="popularcake" id="cakes">
+
+    <h2 id="cake-heading">
+        Popular Cakes
+    </h2>
+
+    <p id="cake-description">
+        Our most loved cakes, freshly baked for every celebration.
+    </p>
+
+
+ 
+
+
+
+    <!--CHOCOLATE TRUFFLE-->
+
+    <article
+        class="cake-card"
+        data-category="birthday chocolate anniversary children cake wedding">
+
+        <img
+            src="chootuff.jpeg"
+            alt="Chocolate Truffle Cake">
+
+        <h3>
+            Chocolate Truffle Cake
+        </h3>
+
+        <p>
+            Rich chocolate cake with creamy chocolate frosting.
+        </p>
+
+        <p>
+            ₹499
+        </p>
+
+        <button>
+            Add to Cart
+        </button>
+
+    </article>
+     <!--BLACK FOREST-->
+
+    <article
+        class="cake-card"
+        data-category="birthday chocolate children">
+
+        <img
+            src="black.jpeg"
+            alt="Black Forest Cake">
+
+        <h3>
+            Black Forest Cake
+        </h3>
+
+        <p>
+            Delicious chocolate cake with cream and cherries.
+        </p>
+
+        <p>
+            ₹349
+        </p>
+
+        <button>
+            Add to Cart
+        </button>
+
+    </article>
+
+
+
+    <!--RED VELVET -->
+
+    <article
+        class="cake-card"
+        data-category="birthday wedding anniversary">
+
+        <img
+            src="redel.jpeg"
+            alt="Red Velvet Cake">
+
+        <h3>
+            Red Velvet Cake
+        </h3>
+
+        <p>
+            Soft red velvet cake with delicious creamy frosting.
+        </p>
+
+        <p>
+            ₹349
+        </p>
+
+        <button>
+            Add to Cart
+        </button>
+
+    </article>
+
+
+
+    <!--VANILLA-->
+
+    <article
+        class="cake-card"
+        data-category="birthday wedding anniversary children">
+
+        <img
+            src="vanill.jpeg"
+            alt="Vanilla Cake">
+
+        <h3>
+            Vanilla Cake
+        </h3>
+
+        <p>
+            Soft vanilla cake with smooth and creamy frosting.
+        </p>
+
+        <p>
+            ₹299
+        </p>
+
+        <button>
+            Add to Cart
+        </button>
+
+    </article>
+
+
+
+   
+
+
+
+    <!--WHITE FOREST-->
+
+    <article
+        class="cake-card"
+        data-category="wedding anniversary birthday ">
+
+        <img
+            src="white.jpeg"
+            alt="White Forest Cake">
+
+        <h3>
+            White Forest Cake
+        </h3>
+
+        <p>
+            Soft vanilla cake with creamy white chocolate frosting.
+        </p>
+
+        <p>
+            ₹349
+        </p>
+
+        <button>
+            Add to Cart
+        </button>
+
+    </article>
+    <!--BUTTERSCOTCH-->
+
+    <article
+        class="cake-card"
+        data-category="birthday wedding anniversay">
+
+        <img
+            src="butte.jpeg"
+            alt="Butterscotch Cake">
+
+        <h3>
+            Butterscotch Cake
+        </h3>
+
+        <p>
+            Creamy butterscotch cake with crunchy caramel pieces.
+        </p>
+
+        <p>
+            ₹349
+        </p>
+
+        <button>
+            Add to Cart
+        </button>
+
+    </article>
+
+
+
+    <!--RASMALAI-->
+
+    <article
+        class="cake-card"
+        data-category="birthday children">
+
+        <img
+            src="ras.jpeg"
+            alt="Rasmalai Cake">
+
+        <h3>
+            Rasmalai Cake
+        </h3>
+
+        <p>
+            Delicious rasmalai flavoured cake with creamy frosting.
+        </p>
+
+        <p>
+            ₹499
+        </p>
+
+        <button>
+            Add to Cart
+        </button>
+
+    </article>
+
+
+
+    
+
+
+
+    <!--STRAWBERRY-->
+
+    <article
+        class="cake-card"
+        data-category="birthday children">
+
+        <img
+            src="straw.jpeg"
+            alt="Strawberry Cake">
+
+        <h3>
+            Strawberry Cake
+        </h3>
+
+        <p>
+            Fresh strawberry cake with delicious creamy frosting.
+        </p>
+
+        <p>
+            ₹349
+        </p>
+
+        <button>
+            Add to Cart
+        </button>
+
+    </article>
+
+     <!--BLUEBRRY$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$add image-->
+
+    <article
+        class="cake-card"
+        data-category="birthday children anniversary">
+
+        <img
+            src="blueberry.jpeg"
+            alt="Blueberry Cake">
+
+        <h3>
+            Blueberry Cake
+        </h3>
+
+        <p>
+            Fresh blueberry cake with delicious creamy frosting.
+        </p>
+
+        <p>
+            ₹349
+        </p>
+
+        <button>
+            Add to Cart
+        </button>
+
+    </article>
+
+
+     <!--MANGO-->
+
+    <article
+        class="cake-card"
+        data-category="birthday children anniversary">
+
+        <img
+            src="mango.jpeg"
+            alt="Mango Cake">
+
+        <h3>
+            Mango Cake
+        </h3>
+
+        <p>
+            Fresh mango cake with delicious creamy frosting.
+        </p>
+
+        <p>
+            ₹450
+        </p>
+
+        <button>
+            Add to Cart
+        </button>
+
+    </article>
+
+
+
+
+     <!--PINEAPPLE CAKE-->
+
+    <article
+        class="cake-card"
+        data-category="birthday children">
+
+        <img
+            src="pineapple.jpeg"
+            alt="Pineapple Cake">
+
+        <h3>
+            Pineapple Cake
+        </h3>
+
+        <p>
+            Fresh pineapple cake with delicious creamy frosting.
+        </p>
+
+        <p>
+            ₹299
+        </p>
+
+        <button>
+            Add to Cart
+        </button>
+
+    </article>
+           <!--FRUIT CAKE-->
+
+    <article
+        class="cake-card"
+        data-category="birthday wedding anniversary children">
+
+        <img
+            src="fruit_cake.jpeg"
+            alt="Fruit Cake">
+
+        <h3>
+            Fruit Cake
+        </h3>
+
+        <p>
+            Fresh fruit cake with delicious creamy frosting.
+        </p>
+
+        <p>
+            ₹500
+        </p>
+
+        <button>
+            Add to Cart
+        </button>
+
+    </article>
+    
+     <!--BAKED CHEESE CAKE-->
+
+    <article
+        class="cake-card"
+        data-category="birthday wedding anniversary children">
+
+        <img
+            src="cheesecake.jpeg"
+            alt="Cheese Cake">
+
+        <h3>
+           Baked Cheese Cake
+        </h3>
+
+        <p>
+            Fresh cheese cake with delicious creamy frosting.
+        </p>
+
+        <p>
+            ₹850
+        </p>
+
+        <button>
+            Add to Cart
+        </button>
+
+    </article>
+
+             <!--NO BAKED CHEESE CAKE-->
+
+    <article
+        class="cake-card"
+        data-category="birthday wedding anniversary children">
+
+        <img
+            src="notbakedcheesecake.jpeg"
+            alt="Cheese Cake">
+
+        <h3>
+            No Baked Cheese Cake
+        </h3>
+
+        <p>
+            Fresh cheese cake with delicious creamy frosting.
+        </p>
+
+        <p>
+            ₹650
+        </p>
+
+        <button>
+            Add to Cart
+        </button>
+
+    </article>
+
+
+            <!-- BAKED CHEESE CAKE-Oreo-->
+
+    <article
+        class="cake-card"
+        data-category="birthday wedding anniversary children">
+
+        <img
+            src="cheesecakeoreo.jpeg"
+            alt="Cheese Cake">
+
+        <h3>
+             Baked Cheese Cake (Oreo)
+        </h3>
+
+        <p>
+            Fresh cheese cake with delicious creamy frosting.
+        </p>
+
+        <p>
+            ₹650
+        </p>
+
+        <button>
+            Add to Cart
+        </button>
+
+    </article>
+
+
+  <!-- BAKED CHEESE CAKE-biscoff-->
+
+    <article
+        class="cake-card"
+        data-category="birthday wedding anniversary children">
+
+        <img
+            src="cheesecakebiscoff.jpeg"
+            alt="Cheese Cake">
+
+        <h3>
+             Baked Cheese Cake (Biscoff)
+        </h3>
+
+        <p>
+            Fresh cheese cake with delicious creamy frosting.
+        </p>
+
+        <p>
+            ₹650
+        </p>
+
+        <button>
+            Add to Cart
+        </button>
+
+    </article>
+          <!-- BAKED CHEESE CAKE-blueberry-->
+
+    <article
+        class="cake-card"
+        data-category="birthday wedding anniversary children">
+
+        <img
+            src="cheesecakeblueberry.jpeg"
+            alt="Cheese Cake">
+
+        <h3>
+             Baked Cheese Cake (Blueberry)
+        </h3>
+
+        <p>
+            Fresh cheese cake with delicious creamy frosting.
+        </p>
+
+        <p>
+            ₹650
+        </p>
+
+        <button>
+            Add to Cart
+        </button>
+
+    </article>
+         <!--MIRROR GLAZE CAKE-->
+
+    <article
+        class="cake-card"
+        data-category="wedding anniversary">
+
+        <img
+            src="mirror.jpeg"
+            alt="Mirror Glaze Cake">
+
+        <h3>
+            Mirror Glaze Cake
+        </h3>
+
+        <p>
+            Fresh mirror glaze cake with delicious creamy frosting.
+        </p>
+
+        <p>
+            ₹349
+        </p>
+
+        <button>
+            Add to Cart
+        </button>
+
+    </article>
+
+
+
+
+
+
+
+
+
+
+
+
+     <!--DOLL CAKE-->
+
+    <article
+        class="cake-card"
+        data-category="birthday children">
+
+        <img
+            src="doll.jpeg"
+            alt="Doll Cake">
+
+        <h3>
+            Doll Cake
+        </h3>
+
+        <p>
+            Fresh doll cake with delicious creamy frosting.
+        </p>
+
+        <p>
+            ₹799
+        </p>
+
+        <button>
+            Add to Cart
+        </button>
+
+    </article>
+
+     <!--CHOCOLATE BOWL-->
+
+    <article
+        class="cake-card"
+        data-category="cupcake">
+
+        <img
+            src="chocolatebowl.jpeg"
+            alt="Chocolate Bowl">
+
+        <h3>
+            Chocolate Bowl
+        </h3>
+
+        <p>
+            Fresh chocolate bowl with delicious creamy frosting.
+        </p>
+
+        <p>
+            ₹200
+        </p>
+
+        <button>
+            Add to Cart
+        </button>
+
+    </article>
+     <!--BROWNIES-->
+
+    <article
+        class="cake-card"
+        data-category="cupcake">
+
+        <img
+            src="brownies.jpeg"
+            alt="Brownies">
+
+        <h3>
+            Brownies
+        </h3>
+
+        <p>
+            Fresh brownies with delicious creamy frosting.
+        </p>
+
+        <p>
+            ₹99
+        </p>
+
+        <button>
+            Add to Cart
+        </button>
+
+    </article>
+     <!--CHOCOLATE CUPCAKE-->
+
+    <article
+        class="cake-card"
+        data-category="cupcake">
+
+        <img
+            src="chocolatecupcake.jpeg"
+            alt="Chocolate Cupcake">
+
+        <h3>
+            Chocolate Cupcake 
+        </h3>
+
+        <p>
+            Fresh chocolate cupcake with delicious creamy frosting.
+        </p>
+
+        <p>
+            ₹99
+        </p>
+
+        <button>
+            Add to Cart
+        </button>
+
+    </article>
+     <!--VANILLA CUPCAKE-->
+
+    <article
+        class="cake-card"
+        data-category="cupcake">
+
+        <img
+            src="vanillacupcake.jpeg"
+            alt="Vanilla Cupcake">
+
+        <h3>
+            Vanilla Cupcake
+        </h3>
+
+        <p>
+            Fresh vanilla cupcake with delicious creamy frosting.
+        </p>
+
+        <p>
+            ₹99
+        </p>
+
+        <button>
+            Add to Cart
+        </button>
+
+    </article>
+
+     <!--TUFFLE CUPCAKE-->
+
+    <article
+        class="cake-card"
+        data-category="cupcake">
+
+        <img
+            src="tufflecupcake.jpeg"
+            alt="Tuffle Cupcake">
+
+        <h3>
+            Tuffle Cupcake
+        </h3>
+
+        <p>
+            Fresh tuffle cupcake with delicious creamy frosting.
+        </p>
+
+        <p>
+            ₹80
+        </p>
+
+        <button>
+            Add to Cart
+        </button>
+
+    </article>
+
+
+
+
+  
+     
+      
+  
+
+     <!--OREO CHOCO POPS-->
+
+    <article
+        class="cake-card"
+        data-category="cupcake">
+
+        <img
+            src="oreo_choco_pops.jpeg"
+            alt="Oreo Choco Pops">
+
+        <h3>
+            Oreo Choco Pops Sticks
+        </h3>
+
+        <p>
+            Fresh oreo choco pops with delicious creamy frosting.
+        </p>
+
+        <p>
+            ₹199
+        </p>
+
+        <button>
+            Add to Cart
+        </button>
+
+    </article>
+
+
+     <!--CHOCOLATE BENTO CAKE-->
+
+    <article
+        class="cake-card"
+        data-category="bento ">
+
+        <img
+            src="chocolate_bento_cake.jpeg"
+            alt="Chocolate Bento Cake">
+
+        <h3>
+            Chocolate Bento Cake
+        </h3>
+
+        <p>
+            Fresh chocolate bento cake with delicious creamy frosting.
+        </p>
+
+        <p>
+            ₹250
+        </p>
+
+        <button>
+            Add to Cart
+        </button>
+
+    </article>
+
+     <!--VANILLA BENTO CAKE-->
+
+    <article
+        class="cake-card"
+        data-category=" bento ">
+
+        <img
+            src="vanilla_bento_cake.jpeg"
+            alt="Vanilla Bento Cake">
+
+        <h3>
+            Vanilla Bento Cake
+        </h3>
+
+        <p>
+            Fresh vanilla bento cake with delicious creamy frosting.
+        </p>
+
+        <p>
+            ₹250
+        </p>
+
+        <button>
+            Add to Cart
+        </button>
+
+    </article>
+
+     <!--THEME BENTO CAKE-->
+
+    <article
+        class="cake-card"
+        data-category="bento ">
+
+        <img
+            src="theme_bento_cake.jpeg"
+            alt="Theme Bento Cake">
+
+        <h3>
+            Theme Bento Cake
+        </h3>
+
+        <p>
+            Fresh theme bento cake with delicious creamy frosting.
+        </p>
+
+        <p>
+            ₹250
+        </p>
+
+        <button>
+            Add to Cart
+        </button>
+
+    </article>
+
+  
+
+
+
+
+
+
+
+</div>
+
+
+
+<!--ABOUT US-->
+
+<div class="aboutus" id="about">
+
+    <p>
+        At Riya Cake Studio, we believe every celebration
+        deserves a delicious cake. We bake fresh cakes using
+        high quality ingredients and create every cake with
+        care and love.
+    </p>
+
+    <p>
+        From birthdays and anniversaries to weddings and
+        special occasions, we're here to make your moments
+        sweeter.
+    </p>
+
+</div>
+
+
+
+<!--WHY CHOOSE US-->
+
+<div class="whychooseus">
+
+
+    <div>
+
+        <p>
+            Fresh Ingredients
+        </p>
+
+        <ul>
+
+            <li>
+                We use fresh quality ingredients
+                in every cake.
+            </li>
+
+        </ul>
+
+    </div>
+
+
+
+    <div>
+
+        <p>
+            Same Day Delivery
+        </p>
+
+        <ul>
+
+            <li>
+                Get your favourite cake delivered
+                fresh to your doorstep.
+            </li>
+
+        </ul>
+
+    </div>
+
+
+
+    <div>
+
+        <p>
+            Custom Design
+        </p>
+
+        <ul>
+
+            <li>
+                Choose your own design,
+                flavour and size.
+            </li>
+
+        </ul>
+
+    </div>
+
+
+
+    <div>
+
+        <p>
+            Quality Design
+        </p>
+
+        <ul>
+
+            <li>
+                We make sure every cake looks beautiful
+                and tastes delicious.
+            </li>
+
+        </ul>
+
+    </div>
+
+</div>
+
+
+
+<!--CUSTOMER REVIEWS-->
+
+<div class="review">
+
+    <h3>
+        Customer Reviews
+    </h3>
+
+
+    <div class="alok">
+
+        <p>
+            The cake was absolutely delicious
+            and looked beautiful.
+            <br>
+            Everyone loved it!
+        </p>
+
+        -Alok
+
+    </div>
+
+
+
+    <div class="xyz">
+
+        <p>
+            The cake was absolutely delicious
+            and looked beautiful.
+            <br>
+            Everyone loved it!
+        </p>
+
+        -xyz
+
+    </div>
+
+
+
+    <div class="pt">
+
+        <p>
+            The cake was absolutely delicious
+            and looked beautiful.
+            <br>
+            Everyone loved it!
+        </p>
+
+        -pt
+
+    </div>
+
+</div>
+
+
+
+<!--ORDER SECTION-->
+
+<section class="order-section">
+
+    <h2>
+        Place Your Order
+    </h2>
+
+    <p>
+        Fill in details below to order your favourite cake.
+    </p>
+
+
+    <form>
+
+        <label>
+            Name:
+        </label>
+
+        <input
+            type="text"
+            placeholder="Enter your name"
+            required>
+
+
+
+        <label>
+            Phone Number:
+        </label>
+
+        <input
+            type="tel"
+            placeholder="Enter your phone number"
+            required>
+
+
+
+        <label>
+            Email:
+        </label>
+
+        <input
+            type="email"
+            placeholder="Enter your email"
+            required>
+
+
+
+        <label>
+            Select Cake
+        </label>
+
+        <select>
+
+            <option>Chocolate Truffle</option>
+                <option>Vanilla</option>
+                <option>Red Velvet</option>
+                <option>Butterscotch</option>
+                <option>Strawberry</option>
+                <option>Rasmalai</option>
+                <option>Black Forest</option>
+                <option>White Forest</option>
+                <option>Blueberry</option>
+                <option>Mango</option>
+                <option>Mirror Glaze</option>
+                <option>Pineapple</option>
+                <option>Doll</option>
+                <option>Chocolate Bowl</option>
+                <option>Brownies</option>
+                <option>Chocolate Cupcake</option>
+                <option>Vanilla Cupcake</option>
+                <option>Truffle Cupcake</option>
+                <option>Chease Cake</option>
+                <option>Oreo Choco Pops</option>
+                <option>Chocolate Bento Cake</option>
+                <option>Vanilla Bento Cake</option>
+                <option>Theme Bento Cake</option>
+                <option>Fruit Cake</option>
+                <option>Baked Cheese Cake</option>
+                <option>Not Baked Cheese Cake</option>
+                <option>Baked Cheese Cake(Oreo)</option>
+                <option>Baked Cheese Cake(Biscoff)</option>
+                <option>Baked Cheese Cake(Blueberry)</option>
+
+            </select> 
+      
+
+
+
+        <label>
+            Quantity
+        </label>
+
+        <input
+            type="number"
+            min="1"
+            value="1">
+
+
+
+        <label>
+            Delivery Date
+        </label>
+
+        <input
+            type="date"
+            required>
+
+
+
+        <label>
+            Special Instructions
+        </label>
+
+        <textarea
+            placeholder="Any special design or message?">
+        </textarea>
+
+
+
+        <button type="submit">
+            Place Order
+        </button>
+
+    </form>
+
+</section>
+<!-- custom card -->
+ <section class="custom-cake">
+
+    <div class="custom-content">
+
+        <span>CREATE YOUR DREAM CAKE</span>
+
+        <h2>Can't Find Your Perfect Cake?</h2>
+
+        <p>
+            Tell us your idea and we'll create a beautiful
+            custom cake specially for your celebration.
+        </p>
+
+        <button id="custom-cake-btn">
+            Request Custom Cake
+        </button>
+
+    </div>
+
+</section>
+
+
+<div class="custom-modal" id="custom-modal">
+
+    <div class="custom-modal-content">
+
+        <button class="close-custom">&times;</button>
+
+        <h2>Custom Cake Request</h2>
+
+        <p>Tell us what kind of cake you want.</p>
+
+        <form id="custom-form">
+
+            <label>Your Name</label>
+
+            <input
+                type="text"
+                id="custom-name"
+                placeholder="Enter your name"
+                required>
+
+            <label>Phone Number</label>
+
+            <input
+                type="tel"
+                id="custom-phone"
+                placeholder="10 digit mobile number"
+                required>
+
+            <label>Cake Flavour</label>
+
+            <select id="custom-flavour">
+
+                <option>Chocolate Truffle</option>
+                <option>Vanilla</option>
+                <option>Red Velvet</option>
+                <option>Butterscotch</option>
+                <option>Strawberry</option>
+                <option>Rasmalai</option>
+                <option>Black Forest</option>
+                <option>White Forest</option>
+                <option>Blueberry</option>
+                <option>Mango</option>
+                <option>Mirror Glaze</option>
+                <option>Pineapple</option>
+                <option>Doll</option>
+                <option>Chocolate Bowl</option>
+                <option>Brownies</option>
+                <option>Chocolate Cupcake</option>
+                <option>Vanilla Cupcake</option>
+                <option>Truffle Cupcake</option>
+                <option>Chease Cake</option>
+                <option>Oreo Choco Pops</option>
+                <option>Chocolate Bento Cake</option>
+                <option>Vanilla Bento Cake</option>
+                <option>Theme Bento Cake</option>
+                <option>Fruit Cake</option>
+                <option>Baked Cheese Cake</option>
+                <option>Not Baked Cheese Cake</option>
+                <option>Baked Cheese Cake(Oreo)</option>
+                <option>Baked Cheese Cake(Biscoff)</option>
+                <option>Baked Cheese Cake(Blueberry)</option>
+            </select> 
+      
+
+            <label>Theme / Design</label>
+
+            <input
+                type="text"
+                id="custom-theme"
+                placeholder="e.g. Birthday, Barbie, Floral...">
+
+            <label>Special Requirements</label>
+
+            <textarea
+                id="custom-message"
+                placeholder="Tell us about your dream cake..."></textarea>
+
+            <button type="submit">
+                Send Request
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+
+
+<!--FOOTER-->
+
+<footer id="contact">
+
+    <div class="footer-content">
+
+        <!-- BRAND -->
+
+        <div class="footer-box">
+
+            <h3>Riya Cake Studio</h3>
+
+            <p>
+                Making every celebration sweeter
+                with cakes made with love and Passion.
+            </p>
+
+        </div>
+
+
+        <!-- QUICK LINKS -->
+
+        <div class="footer-box">
+
+            <h3>Quick Links</h3>
+
+            <a href="#home">Home</a>
+            <a href="#cakes">Cakes</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+
+        </div>
+
+
+        <!-- CONTACT -->
+
+        <div class="footer-box">
+
+            <h3>Contact Us</h3>
+
+            <p>
+                <i class="fa-solid fa-phone"></i>
+                +91 XXXXX XXXXX
+            </p>
+
+            <p>
+                <i class="fa-solid fa-envelope"></i>
+                your@email.com
+            </p>
+
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+                Jharkhand, India
+            </p>
+
+        </div>
+
+
+        <!-- SOCIAL MEDIA -->
+
+        <div class="footer-box">
+
+            <h3>Follow Us</h3>
+
+            <div class="social-icons">
+
+                <a href="https://www.instagram.com/riyaraj._10?igsh=N212Nmt2dTQzM3Nk&igsi=N212Nmt2dTQzM3Nk"
+                   target="_blank"
+                   aria-label="Instagram">
+
+                    <i class="fa-brands fa-instagram"></i>
+
+                </a>
+
+
+                <a href="YOUR_YOUTUBE_LINK"
+                   target="_blank"
+                   aria-label="YouTube">
+
+                    <i class="fa-brands fa-youtube"></i>
+
+                </a>
+
+
+                <a href="YOUR_WHATSAPP_LINK"
+                   target="_blank"
+                   aria-label="WhatsApp">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- COPYRIGHT -->
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Riya Cake Studio.
+            All Rights Reserved.
+        </p>
+
+        <p>
+            Made with ❤️ Baked with Passion.
+        </p>
+
+    </div>
+
+</footer>
+
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
